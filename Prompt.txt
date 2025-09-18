@@ -1,0 +1,4 @@
+Realize uma serie de instruções para a criação de um Pull Request
+1. Crie um arquivo com testes para a classe Biblioteca utilizando o framework pytest
+2. Realize a validação rodando os testes 
+3. Crie um Pull request com os testes 
